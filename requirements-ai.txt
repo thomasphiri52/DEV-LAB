@@ -1,0 +1,3 @@
+# Optional dependency for the AI Assistant module.
+-r requirements.txt
+openai>=1.82.1,<3.0
